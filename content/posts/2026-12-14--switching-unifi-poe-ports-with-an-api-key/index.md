@@ -25,7 +25,7 @@ My setup is a **USW Pro Max 16 PoE** running under **UniFi Network 11.1.61**.
 
 The published Network API documents a PoE power-cycle action, but not a way to leave a port off. For that, I used an **undocumented** device-configuration endpoint.
 
-The pleasant surprise: a Network API key worked for both reading the switch and updating its port configuration. No MFA-backed login session or CSRF token was needed in this experiment. That is convenient, but also makes the key a powerful credential because there are now fine-grained scopes for UniFi tokens.
+The pleasant surprise: a Network API key worked for both reading the switch and updating its port configuration. No MFA-backed login session or CSRF token was needed in this experiment. That is convenient, but also makes the key a powerful credential because there are no fine-grained scopes for UniFi tokens.
 
 The requests go to the local controller over HTTPS with an `X-API-Key` header. Verify the controller's certificate and hostname.
 
